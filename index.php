@@ -14,9 +14,9 @@ require_once __DIR__ . '/components/navbar.php';
     <section class="relative overflow-hidden bg-deep-navy">
         <!-- Background Hero Image with Dark Gradient Overlay -->
         <img 
-            src="https://images.unsplash.com/photo-1541339907198-e08756dedf3f?auto=format&fit=crop&w=1920&q=80" 
-            alt="Gedung kampus Politeknik Negeri Banjarmasin" 
-            class="absolute inset-0 w-full h-full object-cover object-center opacity-30"
+            src="poliban.jpeg" 
+            alt="Gedung utama kampus Politeknik Negeri Banjarmasin" 
+            class="absolute inset-0 w-full h-full object-cover object-center"
         >
         <div class="absolute inset-0 bg-gradient-to-r from-deep-navy/95 via-deep-navy/80 to-deep-navy/40" aria-hidden="true"></div>
 
